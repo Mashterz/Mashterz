@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi there, I'm Paul Njoroge Kamau 👋
 
-<!--
-**Mashterz/Mashterz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+C# & .NET Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build clean, reliable backend services, cross-platform applications, and interactive software using the .NET ecosystem. I enjoy solving practical problems, working with relational databases, and writing maintainable code.
+• 🔭 Currently working on: Tuwexa — A local pickup and drop delivery mobile application built with C#
+• 🌱 Currently learning: Cloud deployment, Docker containerization, and clean architecture patterns
+• 💬 Ask me about: C#, .NET, SQL Server, REST APIs, and cross-platform development
+• 📍 Location: Kiambu, Kenya
+• 📫 How to reach me: your.email@example.com
+
+🛠️ Tech Stack & Tools
+
+Languages
+
+
+Frameworks & Engines
+
+
+
+
+Databases & Tools
+
+
+
+
+
+
+📌 Featured Projects
+
+• Tuwexa – A local pickup and drop delivery mobile application developed in C#.
+• Krazy Games Studio Projects – Indie 2D/3D game prototypes and interactive mechanics built with C# and Unity.
+
+📊 GitHub Stats
